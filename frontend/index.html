@@ -1,0 +1,50 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>QR Anti-Cloning Scanner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>🔍 QR Anti-Cloning Scanner</h2>
+  <video id="video" autoplay></video>
+  <canvas id="canvas" hidden></canvas>
+  <p id="status">Initializing...</p>
+
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html> -->
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QR Anti-Cloning Scanner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <video id="video" autoplay playsinline></video>
+    <canvas id="canvas" hidden></canvas>
+
+    <!-- guidance overlay -->
+    <div id="overlay">
+      <div id="guide">
+        <div id="scan-target"></div>
+        <div id="message">Initializing…</div>
+        <div id="hint">Point camera at QR code</div>
+      </div>
+    </div>
+
+    <div id="statusbar">
+      <span id="status">Initializing…</span>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
